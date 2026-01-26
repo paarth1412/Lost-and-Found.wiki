@@ -1,7 +1,7 @@
 # Installation Setup
 
 This page documents the software installations and configurations performed during the **first DBMS laboratory session**.  
-These tools are required for completing database design, development, and integration tasks throughout the course.
+These tools are required for completing database design, development, server-side execution using Node.js, and integration tasks throughout the course.
 
 ---
 
@@ -26,10 +26,3 @@ WSL provides a Linux environment within Windows, which is required for running d
 
 ```bash
 wsl --install
-
----
-
-## Install Node.js
-
-Node.js is required for executing server-side applications and interacting with database services.
-- Download the LTS(Long Term Support)**** version from: https://nodejs.org/en
