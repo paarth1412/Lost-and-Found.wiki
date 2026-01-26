@@ -26,3 +26,8 @@ WSL provides a Linux environment within Windows, which is required for running d
 
 ```bash
 wsl --install
+
+## Install Node.js
+
+Node.js is required for executing server-side applications and interacting with database services.
+- Download the LTS(Long Term Support)**** version from: https://nodejs.org/en
