@@ -1,7 +1,7 @@
 # Installation Setup
 
 This page documents the software installations and configurations performed during the **first DBMS laboratory session**.  
-These tools are required for completing database design, development, server-side execution using Node.js, and integration tasks throughout the course.
+These tools are required for completing database design, development, and integration tasks throughout the course.
 
 ---
 
