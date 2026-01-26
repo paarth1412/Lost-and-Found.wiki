@@ -20,7 +20,8 @@ IntelliJ IDEA is used as the primary Integrated Development Environment (IDE) fo
 
 WSL provides a Linux environment within Windows, which is required for running database servers and development tools.
 
-### Steps:
+### Steps
+
 1. Open **Command Prompt / PowerShell** as Administrator
 2. Execute the following command:
 
