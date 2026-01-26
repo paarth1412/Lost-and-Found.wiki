@@ -27,3 +27,22 @@ WSL provides a Linux environment within Windows, which is required for running d
 
 ```bash
 wsl --install
+```
+
+## Install Node.js
+Node.js is required for running JavaScript-based backend services, database drivers, and development tools.
+
+### Steps
+
+1) Download Node.js from the official website:
+https://nodejs.org/
+
+2) Install the LTS (Long Term Support) version
+
+3) Keep all default options enabled during installation
+
+4) Verify the installation:
+```bash
+node -v
+npm -v
+```
