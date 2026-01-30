@@ -1,5 +1,3 @@
-# ER Diagram
-
 This page describes the Entity–Relationship (ER) model for the **Lost and Found Management System**.  
 The ER design focuses on correct identification of entities, relationships, keys, and constraints as required for a DBMS laboratory project.
 
