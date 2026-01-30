@@ -1,5 +1,3 @@
-# Project Overview
-
 ## Lost and Found Management System
 
 The **Lost and Found Management System** is a database-driven application designed to help users report, search, and recover lost items using a centralized system. The project focuses on proper database design, data integrity, and structured interaction between users and stored information, as required in a DBMS course.
