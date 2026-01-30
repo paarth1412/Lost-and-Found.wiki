@@ -10,4 +10,4 @@ This project helps users report, track, and recover lost items efficiently using
 
 1. [Installation](Installation)
 2. [Database Setup](Database-Setup)
-3. 
+3. [Project Overview](Project Overview)
