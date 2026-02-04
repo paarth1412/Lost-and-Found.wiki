@@ -6,8 +6,6 @@ This project helps users report, track, and recover lost items efficiently using
 
 ---
 
-## 📌 Lab / Project Sections
-
 1. [Installation](Installation)
 2. [Database Setup](Database-Setup)
 3. [Project Overview](Project-Overview)
