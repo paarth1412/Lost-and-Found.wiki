@@ -1,5 +1,5 @@
 # Assignment 1
-[Assignment 1 (Tutorial on ES modules)](Assignment-1-(Tutorial-on-ES-modules))
+[Tutorial on ES modules](Tutorial-on-ES-modules)
 
 
 # Lost and Found System
